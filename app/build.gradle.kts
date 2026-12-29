@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-  namespace = "com.example"
+  namespace = "com.tacuarita.sereno"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.serenolauncher.krwpxm"
+    applicationId = "com.tacuarita.sereno"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
