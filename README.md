@@ -47,6 +47,13 @@ java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapp
 
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. To run local unit tests, replace `:app:assembleDebug` with `:app:testDebugUnitTest`.
 
+If Robolectric reports a missing JAR with `%20` in the path on Windows, run this in a fresh PowerShell session and retry the test command. It uses the short path to your existing Maven cache when Windows short names are available.
+
+~~~powershell
+$repo = cmd /c 'for %I in ("%USERPROFILE%\.m2\repository") do @echo %~sI'
+$env:JAVA_TOOL_OPTIONS = "$env:JAVA_TOOL_OPTIONS -Dmaven.repo.local=$repo"
+~~~
+
 ### 3. Try Sereno
 
 Connect a device with USB debugging enabled or start an emulator running Android 7.0 (API 24) or later. With Android SDK Platform Tools on your `PATH`, run the following command.

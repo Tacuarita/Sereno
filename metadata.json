@@ -1,6 +1,0 @@
-{
-  "name": "Sereno",
-  "description": "A calm minimalist Android home launcher with system widgets, real app icons, icon pack support, and a searchable alphabetical app drawer.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
