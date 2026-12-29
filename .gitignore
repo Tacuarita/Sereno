@@ -1,0 +1,36 @@
+# Android and Gradle outputs
+build/
+.gradle/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+*.apks
+*.dex
+*.class
+*.log
+
+# Local tooling
+.idea/
+*.iml
+.DS_Store
+.android-preview/
+.aistudio/
+
+# Local configuration and signing material
+local.properties
+.env
+.env.*
+!.env.example
+key.properties
+keystore.properties
+secrets.properties
+google-services.json
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
